@@ -1,7 +1,6 @@
 Text input with keyboard shortcut support and double click highlight support.
 ```HTML
-<a-ui-text-input font="roboto" baseLine="center" anchor="center" value="Text"
-    color="#212121" wrap-count="25" width="1.8" height="0.2"></a-ui-number-input>
+<a-ui-text-input width="0.9" height="0.15" value="something"></a-ui-text-input>
 ```
 | Attribute                        | Component Mapping                      | Default Value     |
 | --------                         | -----------------                      | ----------------- |
