@@ -1,6 +1,4 @@
 A scroll-able content section with automatic clipping of elements - supports all UI primitives and some select aframe primitives eg a-plane, a-circle, a-ring, e-entity.
-### Scroll Pane
-
 ```HTML
 <a-ui-scroll-pane position="0 -0.2 0">
     <a-entity class="container">
