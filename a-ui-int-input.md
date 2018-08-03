@@ -1,4 +1,4 @@
-A text 
+A text input field allowing only whole numbers
 
 ```HTML
 <a-ui-int-input width="1.8" height="0.3"></a-ui-int-input>
