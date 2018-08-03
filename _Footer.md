@@ -1,1 +1,1 @@
-[Aframe](https://aframe.io/docs/0.8.0/introduction/) | [Yoga Layout](https://yogalayout.com/)
+[Aframe](https://aframe.io/docs/0.8.0/introduction/) | [Yoga Layout](https://yogalayout.com/) | [CanvasInput](https://github.com/goldfire/CanvasInput/) 
