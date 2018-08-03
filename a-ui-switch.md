@@ -4,5 +4,5 @@ A toggle switch much like a checkbox
 ```
 | Attribute                        | Component Mapping                      | Default Value     |
 | --------                         | -----------------                      | ----------------- |
-| value                            | ui-switch.value                        | 0.075             |
+| value                            | ui-switch.value                        | false             |
 | disabled                         | ui-switch.disabled                     | false             |
