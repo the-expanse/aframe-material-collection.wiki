@@ -1,4 +1,5 @@
-A single selection radio component```HTML
+A single selection radio component
+```HTML
 <a-entity>
     <a-entity ui-radio></a-entity>
     <a-entity ui-radio="selected:true;"></a-entity>
