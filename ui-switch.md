@@ -14,3 +14,10 @@ A switch component to use instead of a checkbox
 | handleZIndex                      | The z-index or z offset of the handle to raise it up     | number      | 0.01          |
 | intersectableClass                | The class to apply to the handle to allow cursor input   | string      | intersectable |
 | disabled                          | The switch responds to mouse events or not               | boolean     | false         |
+
+
+### Events
+
+| Name | Description |
+| --- | --- |
+| ui-switch-changed | Triggered when the switch is toggled. |
