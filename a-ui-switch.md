@@ -6,3 +6,10 @@ A toggle switch much like a checkbox
 | --------                         | -----------------                      | ----------------- |
 | value                            | ui-switch.value                        | false             |
 | disabled                         | ui-switch.disabled                     | false             |
+
+
+### Events
+
+| Name | Description |
+| --- | --- |
+| ui-switch-changed | Triggered when the switch is toggled. |
